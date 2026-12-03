@@ -71,9 +71,9 @@ Open `http://127.0.0.1:8000/examples/iphone/`. [Example source](examples/iphone/
 | HTML or a client-rendered app | Self-host the bundled module and mark the controls inside a scene with the `glass` attribute. |
 | React or Next.js with server rendering | Render the links and labels on the server. Load the WebGL module on the client after mount or interaction. |
 | A toolbar over a photo or a video | Use that backdrop in the scene. The renderer samples the scene’s backdrop texture. |
-| A fixed bar over arbitrary scrolling page content | Use a solid surface or CSS backdrop filtering. The WebGL scene cannot sample unrelated DOM behind it. |
+| A fixed bar over arbitrary scrolling page content | The WebGL scene cannot sample unrelated DOM behind it. Use the [CSS bar with an SVG lens](skills/liquid-glass-web/references/page-glass.md): the page bends at the rim in desktop Chromium, and other browsers get frosted glass. |
 | Native iOS app | Use SwiftUI or UIKit and the platform’s Liquid Glass APIs. This skill is designed for browser interfaces. |
 
 ## Source and license
 
-Uygar Duzgun maintains the agent instructions, installer and demo under the [MIT License](LICENSE). The bundled WebGL renderer is Zerowing’s Liquid Glass 1.1.1, distributed with its [original MIT notice](skills/liquid-glass-web/assets/LICENSE.zerowing). The review records the exact source revision, file digest and integration limits. [Upstream project](https://github.com/MuhammadaliMS/liquid-glass) · [Release review](docs/upstream-review.md)
+Uygar Duzgun maintains the agent instructions, the page lens script, installer and demo under the [MIT License](LICENSE). The bundled WebGL renderer is Zerowing’s Liquid Glass 1.1.1, distributed with its [original MIT notice](skills/liquid-glass-web/assets/LICENSE.zerowing). The review records the exact source revision, file digest and integration limits. [Upstream project](https://github.com/MuhammadaliMS/liquid-glass) · [Release review](docs/upstream-review.md)
